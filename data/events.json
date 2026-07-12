@@ -1,0 +1,146 @@
+{
+  "1939": [
+    {
+      "title": "Invasion of Poland",
+      "lat": 52.23,
+      "lon": 21.01,
+      "month": 9,
+      "day": 1,
+      "theater": "Europe",
+      "description": "Germany invades Poland on September 1st, triggering Britain and France to declare war two days later.",
+      "keyFigures": ["Adolf Hitler", "Edward Rydz-Śmigły"]
+    }
+  ],
+  "1940": [
+    {
+      "title": "Fall of France",
+      "lat": 48.86,
+      "lon": 2.35,
+      "month": 6,
+      "day": 22,
+      "theater": "Europe",
+      "description": "German forces sweep through the Low Countries and France, forcing a French surrender by June."
+    },
+    {
+      "title": "Battle of Britain",
+      "lat": 51.51,
+      "lon": -0.13,
+      "month": 7,
+      "day": 10,
+      "theater": "Europe",
+      "description": "The Luftwaffe wages an air campaign against Britain; the RAF successfully defends the skies.",
+      "keyFigures": ["Winston Churchill", "Hermann Göring"]
+    }
+  ],
+  "1941": [
+    {
+      "title": "Operation Barbarossa",
+      "lat": 55.76,
+      "lon": 37.62,
+      "month": 6,
+      "day": 22,
+      "theater": "Eastern Front",
+      "description": "Germany launches a massive invasion of the Soviet Union, opening the Eastern Front.",
+      "keyFigures": ["Adolf Hitler", "Joseph Stalin"]
+    },
+    {
+      "title": "Attack on Pearl Harbor",
+      "lat": 21.31,
+      "lon": -157.86,
+      "month": 12,
+      "day": 7,
+      "theater": "Pacific",
+      "description": "Japan attacks the US naval base in Hawaii, bringing the United States into the war.",
+      "casualties": "~2,400 killed, over 1,100 wounded",
+      "keyFigures": ["Isoroku Yamamoto", "Franklin D. Roosevelt"]
+    }
+  ],
+  "1942": [
+    {
+      "title": "Battle of Midway",
+      "lat": 28.21,
+      "lon": -177.37,
+      "month": 6,
+      "day": 4,
+      "theater": "Pacific",
+      "description": "A decisive US naval victory in the Pacific cripples Japan's carrier fleet.",
+      "keyFigures": ["Chester Nimitz", "Isoroku Yamamoto"]
+    },
+    {
+      "title": "Battle of Stalingrad Begins",
+      "lat": 48.71,
+      "lon": 44.51,
+      "month": 8,
+      "day": 23,
+      "theater": "Eastern Front",
+      "description": "One of the bloodiest battles in history begins, marking a turning point on the Eastern Front.",
+      "casualties": "Nearly 2 million total casualties by the battle's end"
+    }
+  ],
+  "1943": [
+    {
+      "title": "Battle of Kursk",
+      "lat": 51.74,
+      "lon": 36.19,
+      "month": 7,
+      "day": 5,
+      "theater": "Eastern Front",
+      "description": "The largest tank battle in history ends in a Soviet victory over German forces."
+    },
+    {
+      "title": "Allied Invasion of Sicily",
+      "lat": 37.60,
+      "lon": 14.02,
+      "month": 7,
+      "day": 9,
+      "theater": "Europe",
+      "description": "Allied troops land in Sicily, leading to the eventual collapse of Mussolini's government.",
+      "keyFigures": ["George S. Patton", "Bernard Montgomery"]
+    }
+  ],
+  "1944": [
+    {
+      "title": "D-Day Landings",
+      "lat": 49.34,
+      "lon": -0.60,
+      "month": 6,
+      "day": 6,
+      "theater": "Europe",
+      "description": "Allied forces land on the beaches of Normandy, opening a Western Front in Europe.",
+      "casualties": "~10,000 Allied casualties on the first day",
+      "keyFigures": ["Dwight D. Eisenhower", "Erwin Rommel"]
+    },
+    {
+      "title": "Liberation of Paris",
+      "lat": 48.86,
+      "lon": 2.35,
+      "month": 8,
+      "day": 25,
+      "theater": "Europe",
+      "description": "Paris is freed from German occupation after four years."
+    }
+  ],
+  "1945": [
+    {
+      "title": "Battle of Berlin",
+      "lat": 52.52,
+      "lon": 13.40,
+      "month": 4,
+      "day": 16,
+      "theater": "Europe",
+      "description": "Soviet forces capture Berlin, leading to Germany's surrender in May.",
+      "keyFigures": ["Georgy Zhukov", "Adolf Hitler"]
+    },
+    {
+      "title": "Atomic Bombing of Hiroshima",
+      "lat": 34.39,
+      "lon": 132.46,
+      "month": 8,
+      "day": 6,
+      "theater": "Pacific",
+      "description": "The United States drops an atomic bomb on Hiroshima, followed by Nagasaki days later, leading to Japan's surrender.",
+      "casualties": "Estimated 70,000-140,000 killed by the end of 1945",
+      "keyFigures": ["Harry S. Truman", "Paul Tibbets"]
+    }
+  ]
+}

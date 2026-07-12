@@ -1,0 +1,158 @@
+body {
+    margin: 0;
+    font-family: Georgia, serif;
+    background: #4d392d;
+    color: #f4e6c2;
+}
+
+header {
+    text-align: center;
+    padding: 20px;
+    background: rgba(40, 25, 15, .75);
+    border-bottom: 2px solid #b68d4c;
+}
+
+h1 {
+    margin: 0;
+    font-size: 32px;
+    letter-spacing: 3px;
+}
+
+header p {
+    opacity: .8;
+}
+
+main {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    padding: 24px;
+    justify-content: center;
+}
+
+#globe-panel {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#builder-globe-container {
+    width: 420px;
+    height: 420px;
+    border: 4px solid #9c6b30;
+    border-radius: 18px;
+    background: rgba(20, 20, 20, .2);
+    box-shadow: 0 0 30px rgba(0, 0, 0, .6);
+    overflow: hidden;
+    cursor: crosshair;
+}
+
+#coord-display {
+    margin-top: 12px;
+    font-size: 15px;
+    opacity: .85;
+}
+
+#form-panel {
+    width: 380px;
+    background: rgba(20, 10, 5, .55);
+    border: 2px solid #9c6b30;
+    border-radius: 12px;
+    padding: 20px;
+}
+
+#form-panel h2 {
+    margin-top: 0;
+    border-bottom: 1px solid #9c6b30;
+    padding-bottom: 8px;
+}
+
+label {
+    display: block;
+    margin-top: 12px;
+    margin-bottom: 4px;
+    font-size: 14px;
+    opacity: .9;
+}
+
+input, select, textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid #9c6b30;
+    background: #f4e6c2;
+    color: #2a1c12;
+    font-family: Georgia, serif;
+}
+
+.row {
+    display: flex;
+    gap: 10px;
+}
+
+.row > div {
+    flex: 1;
+}
+
+.lat-lon-readout {
+    margin-top: 14px;
+    padding: 8px;
+    background: rgba(0, 0, 0, .25);
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+button {
+    cursor: pointer;
+    background: #b68d4c;
+    color: #2a1c12;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 8px;
+    font-weight: bold;
+    font-family: Georgia, serif;
+    margin-top: 16px;
+    transition: .2s;
+}
+
+button:hover {
+    background: #d4ac6e;
+}
+
+#generate-btn {
+    width: 100%;
+}
+
+#output-panel {
+    margin: 0 24px 24px 24px;
+    background: rgba(20, 10, 5, .75);
+    border: 2px solid #9c6b30;
+    border-radius: 12px;
+    padding: 20px;
+}
+
+.output-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.output-header h2 {
+    margin: 0;
+}
+
+#code-output {
+    margin-top: 16px;
+    background: #1e130b;
+    color: #cde3c8;
+    padding: 16px;
+    border-radius: 8px;
+    overflow-x: auto;
+    font-family: "Courier New", monospace;
+    font-size: 13px;
+    line-height: 1.5;
+    white-space: pre-wrap;
+}
